@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06",
+  "mirrors": {
+    "samehadaku": [
+      "https://samehadaku.li"
+    ],
+    "otakudesu": [
+      "https://otakudesu.blog"
+    ],
+    "anoboy": [
+      "https://anoboy.vc",
+      "https://anoboy.at"
+    ],
+    "animesail": [
+      "https://anisail.com"
+    ],
+    "hianime": [
+      "https://hianime.fm",
+      "https://hianime.at"
+    ],
+    "frembed": [
+      "https://frembed.rest",
+      "https://frembed.uno"
+    ]
+  }
+}
